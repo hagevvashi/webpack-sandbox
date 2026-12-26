@@ -16,6 +16,6 @@
     "ts-node": "10.9.2",
     "typescript": "7.1.2",
     "webpack": "5.114.4",
-    "webpack-cli": "7.3.4"
+    "webpack-cli": "8.0.0"
   }
 }
